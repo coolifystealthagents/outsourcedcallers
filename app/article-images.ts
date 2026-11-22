@@ -9,6 +9,7 @@ type Candidate = ArticleImage & { topics: string[] };
 
 // Dimensions are the intrinsic dimensions read from the files in /public.
 const BLOG_IMAGES: Candidate[] = [
+  { src: '/daily22/outsourcedcallers/a-call-opener-time-budget-for-outsourced-appointment-setters.jpg', width: 1200, height: 630, alt: 'A call-opener time budget for outsourced appointment setters', topics: ['opener', 'budget', 'timing', 'appointment'] },
   { src: '/daily21/outsourcedcallers/a-no-show-reason-code-set-for-outsourced-appointment-setters.jpg', width: 1200, height: 630, alt: 'A no-show reason code set for outsourced appointment setters', topics: ['no-show', 'reason-code', 'appointment', 'review'] },
   { src: '/daily20/outsourcedcallers/a-booking-capacity-buffer-for-outsourced-appointment-setters.jpg', width: 1200, height: 630, alt: 'A booking capacity buffer for outsourced appointment setters', topics: ['capacity', 'buffer', 'booking', 'appointment'] },
   { src: '/daily19/outsourcedcallers/a-weekly-booking-discrepancy-review-for-outsourced-appointment-setters.jpg', width: 1200, height: 630, alt: 'A weekly booking discrepancy review for outsourced appointment setters', topics: ['discrepancy', 'booking', 'calendar', 'crm'] },
@@ -30,6 +31,8 @@ const BLOG_IMAGES: Candidate[] = [
 ];
 
 const RESEARCH_IMAGES: Candidate[] = [
+  { src: '/daily22/outsourcedcallers/auditing-whether-appointment-setters-state-the-meeting-length-the-closer-actually-books.jpg', width: 1200, height: 630, alt: 'Auditing whether appointment setters state the meeting length the closer actually books', topics: ['meeting-length', 'duration', 'calendar', 'appointment'] },
+  { src: '/daily22/outsourcedcallers/measuring-how-often-unconfirmed-appointments-get-a-rescue-attempt-before-the-meeting.jpg', width: 1200, height: 630, alt: 'Measuring how often unconfirmed appointments get a rescue attempt before the meeting', topics: ['unconfirmed', 'rescue-attempt', 'confirmation', 'appointment'] },
   { src: '/daily21/outsourcedcallers/auditing-whether-appointment-setters-quote-the-same-cancellation-window-the-closer-enforces.jpg', width: 1200, height: 630, alt: 'Auditing whether appointment setters quote the same cancellation window the closer enforces', topics: ['cancellation', 'policy', 'script', 'appointment'] },
   { src: '/daily21/outsourcedcallers/measuring-how-often-rescheduled-meetings-keep-the-original-preparation-brief.jpg', width: 1200, height: 630, alt: 'Measuring how often rescheduled meetings keep the original preparation brief', topics: ['reschedule', 'brief', 'continuity', 'appointment'] },
   { src: '/daily20/outsourcedcallers/auditing-whether-appointment-setting-scripts-match-the-offer-the-closer-can-deliver.jpg', width: 1200, height: 630, alt: 'Auditing whether appointment-setting scripts match the offer the closer can deliver', topics: ['script', 'offer', 'closer', 'appointment'] },
