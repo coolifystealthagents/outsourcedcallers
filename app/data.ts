@@ -104,6 +104,7 @@ import { nov08BlogPosts, nov08BlogDetails } from './nov08-blog';
 import { nov16BlogPosts, nov16BlogDetails } from './nov16-blog';
 import { nov17BlogPosts, nov17BlogDetails } from './nov17-blog';
 import { nov19BlogPosts, nov19BlogDetails } from './nov19-blog';
+import { nov23BlogPosts, nov23BlogDetails } from './nov23-blog';
 import { nov22BlogPosts, nov22BlogDetails } from './nov22-blog';
 import { nov21BlogPosts, nov21BlogDetails } from './nov21-blog';
 import { nov20BlogPosts, nov20BlogDetails } from './nov20-blog';
@@ -121,6 +122,7 @@ import { nov08ResearchPosts } from './nov08-research';
 import { nov16ResearchPosts } from './nov16-research';
 import { nov17ResearchPosts } from './nov17-research';
 import { nov19ResearchPosts } from './nov19-research';
+import { nov23ResearchPosts } from './nov23-research';
 import { nov22ResearchPosts } from './nov22-research';
 import { nov21ResearchPosts } from './nov21-research';
 import { nov20ResearchPosts } from './nov20-research';
@@ -131,6 +133,7 @@ import { nov10ResearchPosts } from './nov10-research';
 import { nov09ResearchPosts } from './nov09-research';
 
 export const blogPosts = [
+  ...nov23BlogPosts,
   ...nov22BlogPosts,
   ...nov21BlogPosts,
   ...nov20BlogPosts,
@@ -319,6 +322,7 @@ blogPosts.push(...oct13BlogPosts);
 blogPosts.sort((a, b) => (('published' in b ? (b.published ?? '2026-07-28') : '2026-07-28').localeCompare('published' in a ? (a.published ?? '2026-07-28') : '2026-07-28')) || a.slug.localeCompare(b.slug));
 
 export const blogDetails = {
+  ...nov23BlogDetails,
   ...nov22BlogDetails,
   ...nov21BlogDetails,
   ...nov20BlogDetails,
@@ -1756,6 +1760,7 @@ function makeResearchPost([slug, title, excerpt]: readonly [string, string, stri
 }
 
 export const researchPosts: Array<{ slug: string; title: string; excerpt: string; body: string[]; published: string; updated?: string; image?: string; handoff?: { href: string; label: string; text: string } }> = [
+  ...(nov23ResearchPosts as unknown as Array<{ slug: string; title: string; excerpt: string; body: string[]; published: string; updated?: string; image?: string; handoff?: { href: string; label: string; text: string } }>),
   ...(nov22ResearchPosts as unknown as Array<{ slug: string; title: string; excerpt: string; body: string[]; published: string; updated?: string; image?: string; handoff?: { href: string; label: string; text: string } }>),
   ...(nov21ResearchPosts as unknown as Array<{ slug: string; title: string; excerpt: string; body: string[]; published: string; updated?: string; image?: string; handoff?: { href: string; label: string; text: string } }>),
   ...(nov20ResearchPosts as unknown as Array<{ slug: string; title: string; excerpt: string; body: string[]; published: string; updated?: string; image?: string; handoff?: { href: string; label: string; text: string } }>),
