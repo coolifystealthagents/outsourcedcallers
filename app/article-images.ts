@@ -9,6 +9,7 @@ type Candidate = ArticleImage & { topics: string[] };
 
 // Dimensions are the intrinsic dimensions read from the files in /public.
 const BLOG_IMAGES: Candidate[] = [
+  { src: '/daily24/outsourcedcallers/a-call-quality-calibration-sheet-for-outsourced-call-teams.jpg', width: 1200, height: 630, alt: 'A call quality calibration sheet for outsourced call teams', topics: ['calibration', 'quality', 'call-review', 'scorecard'] },
   { src: '/daily23/outsourcedcallers/a-callback-request-log-that-survives-a-shift-handoff.jpg', width: 1200, height: 630, alt: 'A callback request log that survives a shift handoff', topics: ['callback', 'handoff', 'log', 'owner'] },
   { src: '/daily22/outsourcedcallers/a-call-opener-time-budget-for-outsourced-appointment-setters.jpg', width: 1200, height: 630, alt: 'A call-opener time budget for outsourced appointment setters', topics: ['opener', 'budget', 'timing', 'appointment'] },
   { src: '/daily21/outsourcedcallers/a-no-show-reason-code-set-for-outsourced-appointment-setters.jpg', width: 1200, height: 630, alt: 'A no-show reason code set for outsourced appointment setters', topics: ['no-show', 'reason-code', 'appointment', 'review'] },
@@ -32,6 +33,8 @@ const BLOG_IMAGES: Candidate[] = [
 ];
 
 const RESEARCH_IMAGES: Candidate[] = [
+  { src: '/daily24/outsourcedcallers/auditing-whether-call-attempt-timestamps-match-the-dialer-export.jpg', width: 1200, height: 630, alt: 'Auditing whether call attempt timestamps match the dialer export', topics: ['timestamp', 'dialer-export', 'attempt', 'audit'] },
+  { src: '/daily24/outsourcedcallers/measuring-how-often-warm-transfer-notes-omit-the-receiving-owner.jpg', width: 1200, height: 630, alt: 'Measuring how often warm transfer notes omit the receiving owner', topics: ['warm-transfer', 'owner', 'call-note', 'measurement'] },
   { src: '/daily23/outsourcedcallers/auditing-whether-outbound-call-dispositions-match-the-recorded-call-outcome.jpg', width: 1200, height: 630, alt: 'Auditing whether outbound call dispositions match the recorded call outcome', topics: ['disposition', 'outbound', 'recording', 'outcome'] },
   { src: '/daily23/outsourcedcallers/measuring-how-often-caller-identity-verification-is-skipped-before-account-changes.jpg', width: 1200, height: 630, alt: 'Measuring how often caller identity verification is skipped before account changes', topics: ['identity', 'verification', 'account-change', 'audit'] },
   { src: '/daily22/outsourcedcallers/auditing-whether-appointment-setters-state-the-meeting-length-the-closer-actually-books.jpg', width: 1200, height: 630, alt: 'Auditing whether appointment setters state the meeting length the closer actually books', topics: ['meeting-length', 'duration', 'calendar', 'appointment'] },
