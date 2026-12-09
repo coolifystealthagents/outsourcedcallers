@@ -289,10 +289,10 @@ const stakeholderRouting: Detail = {
 };
 
 const entries = [
-  {slug:'inbound-call-overflow-trigger-design',title:'How to design overflow triggers for outsourced inbound call handling',excerpt:'Choose measurable queue conditions that activate controlled overflow without hiding staffing, routing, or handoff failures.',detail:overflow},
-  {slug:'appointment-setting-calendar-conflict-recovery',title:'A calendar conflict recovery process for outsourced appointment setting',excerpt:'Recover double bookings and blocked times while preserving prospect agreement, routing rules, and calendar evidence.',detail:calendarConflict},
-  {slug:'outbound-calling-contact-timezone-controls',title:'Timezone controls for outsourced outbound calling campaigns',excerpt:'Verify and apply contact-local calling windows without treating an area code, headquarters address, or CRM default as proof.',detail:timezoneControls},
-  {slug:'lead-qualification-multiple-stakeholder-routing',title:'How to route leads with multiple buying stakeholders',excerpt:'Map decision evidence across sponsors, users, evaluators, and approvers without collapsing person-level permissions or claims.',detail:stakeholderRouting},
+
+
+
+
   ...oct05Batch2Entries,
   ...oct05Batch3Entries,
 ] as const;

@@ -7,30 +7,30 @@ type Aug13Seed = {
   detail: string;
 };
 
-export const aug13BlogPosts = [
-  { slug: 'appointment-setting-meeting-brief-quality', title: 'Appointment setting meeting brief quality guide', excerpt: 'A practical guide to giving an owner the context needed before a qualified meeting, including the prospect’s stated need, timing, and unanswered question.', published: '2026-08-13', focus: 'meeting briefs', detail: 'A meeting brief should make the conversation easier before it starts, not merely prove that a calendar slot exists.' },
-  { slug: 'lead-qualification-authority-signal-questions', title: 'Lead qualification authority-signal questions', excerpt: 'How to learn who belongs in a buying conversation without pressing for sensitive information or making a commercial decision on the caller’s behalf.', published: '2026-08-13', focus: 'authority signals', detail: 'Authority questions work best when they clarify who should join the next conversation rather than trying to force a decision on the first call.' },
-  { slug: 'inbound-call-language-access-handoff', title: 'Inbound call language-access handoff guide', excerpt: 'A respectful way to identify a language need, preserve the caller’s request, and connect the conversation to the right person.', published: '2026-08-13', focus: 'language-access handoffs', detail: 'A language-access handoff should preserve dignity and context while making the next human connection obvious.' },
-  { slug: 'customer-follow-up-success-check-in', title: 'Customer follow-up success check-in questions', excerpt: 'A focused set of questions for learning whether a customer reached the intended outcome and what support is still needed.', published: '2026-08-13', focus: 'success check-ins', detail: 'A success check-in is useful when it discovers the customer’s current outcome instead of reopening every part of the relationship.' },
-  { slug: 'outbound-calling-industry-segment-notes', title: 'Outbound calling industry-segment notes', excerpt: 'How to keep industry context visible in a prospecting conversation while separating known facts from assumptions.', published: '2026-08-13', focus: 'industry-segment notes', detail: 'Industry notes help a caller sound prepared only when they distinguish evidence in the record from a guess about the business.' },
-  { slug: 'filipino-caller-active-listening-cues', title: 'Filipino caller active-listening cues', excerpt: 'Short cues that help Filipino callers clarify meaning, reflect a customer’s answer, and avoid rushing to the next question.', published: '2026-08-13', focus: 'active listening', detail: 'Active listening is visible in the small follow-up question that checks meaning before a result is recorded.' },
-  { slug: 'appointment-setting-time-zone-confirmation', title: 'Appointment setting time-zone confirmation guide', excerpt: 'A clear way to confirm time zone, preferred contact details, and calendar expectations before a meeting request is handed over.', published: '2026-08-13', focus: 'time-zone confirmation', detail: 'Time-zone confirmation protects the customer’s calendar and gives the owner a precise handoff rather than a vague booking request.' },
-  { slug: 'customer-follow-up-product-feedback-capture', title: 'Customer follow-up product feedback capture', excerpt: 'A neutral structure for capturing what a customer noticed, what outcome they expected, and which product questions need review.', published: '2026-08-13', focus: 'product feedback', detail: 'Product feedback becomes useful when the note separates the observed experience from the interpretation of why it happened.' },
-  { slug: 'order-confirmation-call-partial-order-review', title: 'Order confirmation partial-order review guide', excerpt: 'How to confirm which items belong to an order, record a discrepancy, and pause before making a fulfillment promise.', published: '2026-08-13', focus: 'partial-order reviews', detail: 'A partial-order call should narrow the discrepancy to identifiable items and route fulfillment decisions to the responsible owner.' },
-  { slug: 'database-verification-call-source-confidence', title: 'Database verification source-confidence guide', excerpt: 'A field-by-field method for recording where a customer detail came from and how confident the business should be before updating it.', published: '2026-08-13', focus: 'source confidence', detail: 'Source confidence keeps a spoken correction from becoming an unquestioned database fact.' },
-  { slug: 'renewal-reminder-call-value-recap', title: 'Renewal reminder value-recap guide', excerpt: 'A concise way to recap the customer’s stated use and open questions while leaving renewal terms and account decisions with the owner.', published: '2026-08-13', focus: 'value recaps', detail: 'A value recap should reflect the customer’s own use case, not introduce an unsupported claim about what renewal will deliver.' },
-  { slug: 'win-back-call-reason-for-leaving', title: 'Win-back call reason-for-leaving guide', excerpt: 'Questions for learning why a former customer left, recording the answer without pressure, and routing any requested remedy for review.', published: '2026-08-13', focus: 'reasons for leaving', detail: 'A former customer’s reason for leaving deserves a clean record and a respectful close, even when there is no immediate next step.' },
-  { slug: 'survey-calling-open-ended-answer-notes', title: 'Survey calling open-ended answer notes', excerpt: 'How to capture open-ended survey answers faithfully without compressing a nuanced response into a misleading label.', published: '2026-08-13', focus: 'open-ended answers', detail: 'Open-ended responses need enough of the respondent’s meaning to remain useful after the call is over.' },
-  { slug: 'reception-overflow-caller-callback-window', title: 'Reception overflow callback-window guide', excerpt: 'A practical way to capture when a caller can receive a reply, what the reply concerns, and who should own it.', published: '2026-08-13', focus: 'callback windows', detail: 'A callback window is only actionable when it is paired with the reason for the call and the person responsible for replying.' },
-  { slug: 'outbound-caller-second-attempt-context', title: 'Outbound caller second-attempt context guide', excerpt: 'What to review before a second call so the conversation respects the first attempt, the stated preference, and the reason for trying again.', published: '2026-08-13', focus: 'second-attempt context', detail: 'A second attempt should add context or honor a stated request; it should never be an automatic repeat with no new reason.' },
-  { slug: 'filipino-caller-customer-preference-summary', title: 'Filipino caller customer-preference summary guide', excerpt: 'A compact format for recording contact preferences, effective timing, and the limits of what the customer agreed to discuss.', published: '2026-08-13', focus: 'preference summaries', detail: 'A preference summary gives the next caller a useful boundary, not permission to infer more than the customer said.' },
-  { slug: 'appointment-setting-competing-priority-discovery', title: 'Appointment setting competing-priority discovery', excerpt: 'How to understand what else is competing for a prospect’s attention and give the owner a realistic next-conversation brief.', published: '2026-08-13', focus: 'competing priorities', detail: 'Competing priorities explain timing better than a generic urgency label and can make a handoff materially more useful.' },
-  { slug: 'inbound-call-missing-detail-recovery', title: 'Inbound call missing-detail recovery guide', excerpt: 'A calm method for recovering a missing name, number, or request detail without making the caller repeat the whole conversation.', published: '2026-08-13', focus: 'missing-detail recovery', detail: 'Recovering one missing detail should reduce friction while keeping the caller’s original purpose intact.' },
-  { slug: 'outbound-calling-referral-introduction-notes', title: 'Outbound calling referral-introduction notes', excerpt: 'A note structure for referral conversations that records the connection, permission, purpose, and next action clearly.', published: '2026-08-13', focus: 'referral introductions', detail: 'Referral context is valuable only when the note identifies how the introduction was made and what the recipient expects next.' },
-  { slug: 'customer-follow-up-delayed-resolution-update', title: 'Customer follow-up delayed-resolution update guide', excerpt: 'How to update a customer when an answer is not ready, state what remains open, and avoid promising a result you cannot control.', published: '2026-08-13', focus: 'delayed-resolution updates', detail: 'A delayed-resolution update builds trust by naming what is known, what is still being checked, and who owns the next reply.' },
-  { slug: 'database-verification-call-duplicate-evidence', title: 'Database verification duplicate-evidence guide', excerpt: 'A careful way to collect evidence when two records may belong to one person without merging, deleting, or exposing extra information.', published: '2026-08-13', focus: 'duplicate evidence', detail: 'Duplicate evidence should help the data owner decide without asking a caller to make an irreversible record change.' },
-  { slug: 'call-quality-review-context-reconstruction', title: 'Call quality context-reconstruction guide', excerpt: 'A review method for checking whether a call note preserves the customer’s purpose, answer, uncertainty, and next owner.', published: '2026-08-13', focus: 'context reconstruction', detail: 'Context reconstruction tests whether another person can understand the call without relying on the reviewer’s assumptions.' },
-] as const satisfies readonly Aug13Seed[];
+export const aug13BlogPosts: Aug13Seed[] = [
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+];
 
 export function makeAug13Detail(post: typeof aug13BlogPosts[number]) {
   const title = post.title;

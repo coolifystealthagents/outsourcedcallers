@@ -1,11 +1,11 @@
 type ResearchTopic = { slug:string; title:string; excerpt:string; question:string; unit:string; risk:string; owner:string };
 
 const topics: ResearchTopic[] = [
-  {slug:'callback-window-reconfirmation-research',title:'When should a callback window be reconfirmed?',excerpt:'A research framework for deciding when an aging callback preference needs a fresh confirmation.',question:'when an aging callback window needs fresh confirmation',unit:'a released follow-up record and its later contact history',risk:'an old preference is treated as permanent permission',owner:'customer follow-up owner'},
-  {slug:'warm-transfer-completion-evidence-research',title:'What evidence proves a warm transfer was completed?',excerpt:'A study design that separates an attempted transfer from a connection the receiving owner accepted.',question:'what evidence distinguishes a transfer attempt from an accepted connection',unit:'an inbound call, transfer event, receiving party state, and fallback note',risk:'an attempted transfer is reported as a completed handoff',owner:'reception owner'},
-  {slug:'lead-qualification-unknown-field-research',title:'How should unknown fields affect lead qualification?',excerpt:'An evidence-led method for keeping missing qualification answers visible instead of converting them into negative signals.',question:'how unknown answers should affect a lead qualification result',unit:'a released lead record, approved questions, answers, and final owner review',risk:'missing information is silently coded as disqualification',owner:'sales qualification owner'},
-  {slug:'suppression-list-sync-lag-research',title:'How should teams study suppression-list sync lag?',excerpt:'A control-focused study of the interval between a stop request and its appearance in every released calling list.',question:'how to measure and review suppression-list synchronization lag',unit:'a stop request, source list, suppression event, and later queue state',risk:'a person receives another call after asking for contact to stop',owner:'campaign compliance owner'},
-  {slug:'call-note-correction-provenance-research',title:'What should a corrected call note preserve?',excerpt:'A research method for testing whether note corrections retain the original evidence, editor, reason, and decision trail.',question:'what evidence a corrected call note must preserve',unit:'the original note, correction, reason, editor, and resulting owner action',risk:'a later edit makes an inference look like something heard on the call',owner:'call quality owner'}
+
+
+
+
+
 ];
 
 const sources = [

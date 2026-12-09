@@ -14,7 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   add('/', 'weekly', 1);
   for (const path of ['/about', '/services', '/blog', '/research', '/privacy', '/terms', '/cancellation', '/cancellation-policy']) add(path, 'monthly', 0.7);
   add('/contact-us', 'monthly', 0.9);
-  add('/blog/top-30-outbound-calling-companies', 'monthly', 0.7);
 
   const blogPageCount = Math.max(1, Math.ceil(blogPosts.length / 20));
   for (let page = 2; page <= blogPageCount; page += 1) add(`/blog/page/${page}`, 'weekly', 0.5);

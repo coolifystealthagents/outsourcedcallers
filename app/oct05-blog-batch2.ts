@@ -145,6 +145,6 @@ const addressBoundaries: Detail = {
 };
 
 export const oct05Batch2Entries = [
-  {slug:'customer-follow-up-duplicate-request-consolidation',title:'How to consolidate duplicate customer follow-up requests',excerpt:'Coordinate related requests without losing separate promises, deadlines, preferences, evidence, or accountable owners.',detail:duplicateRequests},
-  {slug:'order-confirmation-address-change-boundaries',title:'Address-change boundaries for outsourced order confirmation callers',excerpt:'Separate address confirmation from authorization, fulfillment impact, system application, and truthful customer updates.',detail:addressBoundaries},
+
+
 ] as const;

@@ -1,18 +1,18 @@
 type Topic = { slug:string; title:string; excerpt:string; lane:string; problem:string; evidence:string; owner:string; boundary:string };
 
 const topics: Topic[] = [
-  {slug:'appointment-setting-no-show-recovery-brief',title:'Appointment setting no-show recovery brief',excerpt:'A practical brief for handling a missed meeting without guessing why it happened or promising a replacement slot.',lane:'appointment setting',problem:'a scheduled attendee does not join',evidence:'the confirmed invitation, attendance state, and attendee response',owner:'calendar owner',boundary:'confirm a new time or explain the absence'},
-  {slug:'customer-follow-up-owner-response-window',title:'Customer follow-up owner response window',excerpt:'How to give callers a useful response window for questions that must return to a business owner.',lane:'customer follow-up',problem:'a customer question needs an owner decision',evidence:'the original request, routing time, and current owner state',owner:'customer account owner',boundary:'promise an answer or invent a deadline'},
-  {slug:'inbound-call-warm-transfer-fallback',title:'Inbound call warm-transfer fallback',excerpt:'A fallback routine for inbound calls when the intended transfer recipient cannot take the call.',lane:'inbound reception',problem:'the intended recipient is unavailable',evidence:'the caller identity check, requested person, purpose, and preferred reply route',owner:'reception owner',boundary:'disclose availability details or promise a callback'},
-  {slug:'outbound-calling-list-expiry-review',title:'Outbound calling list expiry review',excerpt:'A pre-call review for deciding whether an aging outbound list still has a valid purpose and contact basis.',lane:'outbound calling',problem:'a released list has aged before use',evidence:'the list source, release date, purpose, and current suppression state',owner:'campaign owner',boundary:'revive an expired purpose or override a stop request'},
-  {slug:'lead-qualification-budget-language-boundary',title:'Lead qualification budget language boundary',excerpt:'How callers can record budget context without turning a qualification call into pricing advice.',lane:'lead qualification',problem:'a prospect raises budget or price',evidence:'the prospect wording, approved range question, and unresolved commercial request',owner:'sales owner',boundary:'quote a price, approve a discount, or judge affordability'},
-  {slug:'database-verification-duplicate-record-hold',title:'Database verification duplicate-record hold',excerpt:'A hold process for suspected duplicate records that keeps callers from merging identities on the fly.',lane:'database verification',problem:'two records may describe the same person or account',evidence:'the conflicting identifiers, sources, and fields checked',owner:'data owner',boundary:'merge, delete, or choose the authoritative record'},
-  {slug:'renewal-reminder-cancellation-request-route',title:'Renewal reminder cancellation request route',excerpt:'A clean handoff when a renewal reminder produces a cancellation request instead of a confirmation.',lane:'renewal reminders',problem:'the customer asks to cancel during a reminder call',evidence:'the stated request, product or account reference, and preferred confirmation route',owner:'renewal account owner',boundary:'cancel service, interpret terms, or promise a refund'},
-  {slug:'order-confirmation-address-change-hold',title:'Order confirmation address change hold',excerpt:'How to pause an order-confirmation call when the customer asks to change a delivery address.',lane:'order confirmation',problem:'the customer supplies a different delivery address',evidence:'the released address, requested change, identity state, and order reference',owner:'fulfillment owner',boundary:'edit the order or guarantee delivery'},
-  {slug:'survey-calling-partial-completion-code',title:'Survey calling partial-completion code',excerpt:'A result code for surveys that end after some answers without treating the record as complete or failed.',lane:'survey calling',problem:'a respondent stops after answering part of the survey',evidence:'the questions reached, answers voluntarily given, and stop reason if offered',owner:'survey owner',boundary:'pressure the respondent or fill unanswered fields'},
-  {slug:'win-back-call-prior-complaint-route',title:'Win-back call prior-complaint route',excerpt:'A respectful route for former customers who raise an unresolved complaint during a win-back call.',lane:'win-back calling',problem:'a former customer raises a prior complaint',evidence:'the customer wording, known case reference, and requested next step',owner:'service recovery owner',boundary:'declare the complaint resolved or offer compensation'},
-  {slug:'filipino-caller-script-exception-note',title:'Filipino caller script exception note',excerpt:'A short note format for moments when the approved script does not cover the request heard on a call.',lane:'Filipino caller operations',problem:'the conversation leaves the released script',evidence:'the exact request, last approved step, and reason the caller paused',owner:'calling program owner',boundary:'extend the script through improvisation'},
-  {slug:'call-quality-review-coaching-closure',title:'Call quality review coaching closure',excerpt:'A closure record that shows whether a coaching point was understood, practiced, and checked in later work.',lane:'call quality review',problem:'a review identifies a specific process miss',evidence:'the reviewed example, correction, practice result, and follow-up sample',owner:'quality owner',boundary:'treat one example as a broad performance verdict'}
+
+
+
+
+
+
+
+
+
+
+
+
 ];
 
 const sourceList = [
