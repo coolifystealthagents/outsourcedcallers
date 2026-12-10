@@ -1,0 +1,8 @@
+.oc-category-links { display:flex; flex-wrap:wrap; gap:1rem 1.5rem; padding-block:1rem; }
+.oc-category-links a { text-decoration:underline; text-underline-offset:.2em; }
+.oc-category { padding-block:clamp(2.5rem,5vw,5rem); scroll-margin-top:9rem; }
+.oc-category > h2 { margin-bottom:1.4rem; }
+.oc-category .oc-directory { grid-auto-flow:dense; }
+.oc-example p { max-width:75ch; }
+.oc-example h3 { margin-top:1.5rem; }
+.oc-centered-faq h2, .oc-centered-faq .oc-kicker { text-align:center; }

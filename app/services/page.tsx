@@ -1,3 +1,4 @@
+import './call-directory.css';
 import type { Metadata } from 'next';
 import { Header, Footer, JsonLd } from '../components';
 import { commercialServices } from '../commercial-data';
@@ -20,6 +21,12 @@ export const metadata: Metadata = {
   twitter: { card: 'summary_large_image', title, description, images: ['/aug21-heroes/outbound-calling-suppression-reason-audit.png'] },
 };
 
+const callingGroups = [
+  { id:'incoming-calls', title:'Answer and route inbound calls', slugs:['inbound-call-handling','reception-overflow','order-confirmation-calls'] },
+  { id:'meets-and-follow-ups', title:'Schedule and follow up', slugs:['outbound-lead-qualification','appointment-setting','customer-follow-up-calls','event-registration-calls','win-back-campaign-support','renewal-reminder-calls'] },
+  { id:'verify-and-review', title:'Verify and review call records', slugs:['survey-calling','database-verification-calls','call-quality-review'] },
+];
+
 export default function ServicesPage() {
   const schema = { '@context': 'https://schema.org', '@graph': [
     { '@type': 'CollectionPage', '@id': `${base}/services#page`, name: title, description, url: `${base}/services`, mainEntity: { '@id': `${base}/services#list` } },
@@ -33,7 +40,7 @@ export default function ServicesPage() {
 
     <section className="oc-section"><div className="oc-shell oc-problem"><div><p className="oc-kicker">Service overview</p><h2>Every call should end in a state your team can use.</h2></div><div><p>Outsourced calling is most useful when the caller receives a released record, current words, limited authority, and a destination for exceptions. The output is not simply a call. It is a verified outcome, a readable note, a respected preference, or a handoff another owner accepts.</p><p>These service guides show what each lane can cover, what your team must provide, and which decisions should remain internal.</p></div></div></section>
 
-    <section className="oc-section oc-paper-band" id="service-directory"><div className="oc-shell"><p className="oc-kicker">Service directory</p><h2>Find the operation that matches the next action</h2><div className="oc-directory">{commercialServices.map(service => <a href={`/services/${service.slug}`} key={service.slug}><img className="oc-directory-photo" src={servicePhotography[service.slug].src} alt={servicePhotography[service.slug].alt} loading="lazy" /><h3>{service.title}</h3><p>{service.description}</p><span>View scope and controls</span></a>)}</div></div></section>
+    <section className="oc-section oc-paper-band" id="service-directory"><div className="oc-shell"><p className="oc-kicker">Service directory</p><h2>Find the operation that matches the next action</h2><nav className="oc-category-links" aria-label="Service categories">{callingGroups.map(g=><a key={g.id} href={`#${g.id}`}>{g.title}</a>)}</nav>{callingGroups.map(g=><section className="oc-category" key={g.id} id={g.id}><h2>{g.title}</h2><div className="oc-directory">{commercialServices.filter(service=>g.slugs.includes(service.slug)).map(service => <a href={`/services/${service.slug}`} key={service.slug}><img className="oc-directory-photo" src={servicePhotography[service.slug].src} alt={servicePhotography[service.slug].alt} loading="lazy" /><h3>{service.title}</h3><p>{service.description}</p><span>View scope and controls</span></a>)}</div></section>)}</div></section>
 
     <section className="oc-section"><div className="oc-shell"><p className="oc-kicker">Decision guidance</p><h2>Choose by operational outcome</h2><div className="oc-decision-grid"><article><h3>Generate a sales handoff</h3><p>Compare lead qualification and appointment setting when the intended result is fit evidence or a prepared meeting.</p></article><article><h3>Protect customer continuity</h3><p>Use inbound handling, reception overflow, or follow up when the result is a resolved routine request or an owned message.</p></article><article><h3>Confirm a known record</h3><p>Order confirmation, renewal reminders, and database verification begin with an existing source record and narrow authority.</p></article><article><h3>Run a controlled campaign</h3><p>Event registration, survey calling, and win back support require a released audience, honest denominator, and clear exit states.</p></article><article><h3>Inspect the operation</h3><p>Call quality review compares the conversation, record, outcome, and handoff against one approved standard.</p></article></div></div></section>
 

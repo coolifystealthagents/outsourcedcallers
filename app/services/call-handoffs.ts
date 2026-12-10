@@ -1,0 +1,68 @@
+export const callHandoffs: Record<string, {
+  title: string; scenario: string; output: string; q: string; a: string; cta: string;
+}> = {
+  'appointment-setting': {
+    title: 'Hand sales a meeting with the reason for it',
+    scenario: 'A prospect says the issue is relevant but another person owns purchasing. The caller uses the approved questions to confirm the business need, records who should attend, offers slots within the sales team’s rules, and sends the account owner a note showing what was confirmed and what remains open.',
+    output: 'The handoff records the list source, script version, permission or suppression status where applicable, qualification evidence, calendar details, and internal meeting owner. Confirm staffing location and dialing requirements when scoping the role.',
+    q: 'What counts as a qualified appointment?',
+    a: 'Agree the qualifying questions and required attendees before calling. The record should distinguish a confirmed fit from a booked conversation that still needs discovery.',
+    cta: 'Scope appointment setting and sales handoffs',
+  },
+  'inbound-call-handling': {
+    title: 'Route an urgent delivery call with its context intact',
+    scenario: 'A caller reports that a delivery missed its expected window. The agent follows the approved identity and routing rules, captures the order reference and callback preference, and transfers the call when the responsible team is available. An unsuccessful transfer creates a callback record with an owner and deadline.',
+    output: 'Agree the coverage windows and capacity rules. Your team receives caller intent, verified contact detail, routing result, escalation owner, and callback deadline in the designated queue.',
+    q: 'What happens if the destination team is unavailable?',
+    a: 'Follow the approved fallback for that category. Record the transfer attempt and requested next action so the assigned owner can complete the callback.',
+    cta: 'Review inbound call coverage and routing',
+  },
+  'reception-overflow': {
+    title: 'Protect the front desk during a peak without creating a second queue',
+    scenario: 'The receptionist is serving a visitor when another call reaches the published overflow rule. The caller captures the message, checks whether the request qualifies for a booking, and leaves one record in the shared queue. The receptionist can see if the caller already received an appointment or still needs a reply.',
+    output: 'The overflow log shows when the fallback was reached, intent, information captured, and who owns the next step. A confirmed appointment includes the applicable booking rule and confirmation detail.',
+    q: 'Can overflow coverage handle both messages and appointments?',
+    a: 'Yes, where both are in scope. Give callers a clear appointment rule and a message-only fallback for requests that need front-desk approval.',
+    cta: 'Plan reception overflow coverage',
+  },
+  'customer-follow-up-calls': {
+    title: 'Continue a follow-up from the last agreed contact',
+    scenario: 'A buyer asked for a callback after reviewing a quote. The caller checks the previous commitment, places the approved follow-up, and logs the result. A policy or terms question is routed to the account owner before the caller promises another update.',
+    output: 'Keep the approved cadence, each attempt, customer preference, agreed callback date, and owner together. Pause or close records under your suppression, permission, and escalation rules.',
+    q: 'How do you prevent duplicate calls?',
+    a: 'Use one queue as the source of truth. Check recent activity and open commitments before calling, then record the disposition and next date in the same system.',
+    cta: 'Discuss a customer follow-up queue',
+  },
+  'event-registration-calls': {
+    title: 'Confirm participation and capture useful post-event feedback',
+    scenario: 'A registrant wants to change an attendee name and asks about venue access. The caller verifies the registration, updates only the fields permitted by the organizer, and routes the access question to the event owner. After the event, the approved follow-up uses the updated attendee list.',
+    output: 'Coordinate approved contacts, invitation status, confirmed attendance, access questions, and post-event feedback in one record. The organizer authorizes list sources and changes to registration policy.',
+    q: 'Can callers contact people who were not on the original list?',
+    a: 'Use only approved contacts under the organizer’s outreach rules. Route proposed additions to the event owner before including them in the calling queue.',
+    cta: 'Review event calling and registration scope',
+  },
+  'renewal-reminder-calls': {
+    title: 'Distinguish a reminder outcome from a renewal decision',
+    scenario: 'A customer due for renewal asks whether changing plans affects their next charge. The caller records the question, uses only approved wording, and routes the pricing or cancellation request to the account owner with the renewal date and callback commitment.',
+    output: 'Track reached and unreached contacts separately from confirmed, declined, or pending decisions. The handoff includes the account reference, next due date, and sales or account owner.',
+    q: 'Who handles cancellation or upgrade decisions?',
+    a: 'Your designated owner controls the terms and records the decision. The caller can document the request and follow an approved routing procedure.',
+    cta: 'Scope renewal and cancellation handoffs',
+  },
+  'order-confirmation-calls': {
+    title: 'Confirm the order without retaining payment details in notes',
+    scenario: 'A customer calls about an order with a failed payment. The caller follows the approved verification steps, confirms the order details, and directs the customer to the permitted secure payment path. The order record shows the payment status and who checks the next update.',
+    output: 'The team receives the order reference, order or billing question, confirmation state, payment status, and open action. Payment credentials remain within your approved payment system.',
+    q: 'Can the caller take payment details?',
+    a: 'Only through the payment process your organization has authorized for that role. Keep credentials out of tickets, call notes, and handoff logs.',
+    cta: 'Review phone order and billing handoffs',
+  },
+  'survey-calling': {
+    title: 'Keep executive interview feedback traceable to the question asked',
+    scenario: 'A decision-maker answers one question but prefers to defer a procurement question. The caller records the completed response under the approved question ID, marks the skipped item, and preserves the contact’s follow-up preference for the research owner.',
+    output: 'Send the approved account and contact list, interview script version, completed and missing answers, and neutral notes about anything that needs clarification. Keep observations separate from interpretations.',
+    q: 'Can we compare answers after a question changes?',
+    a: 'Record the version and effective date. Let the research owner decide whether the old and new responses are comparable before combining them.',
+    cta: 'Scope decision-maker survey calls',
+  },
+};
