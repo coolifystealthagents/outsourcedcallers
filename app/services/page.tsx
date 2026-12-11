@@ -24,6 +24,7 @@ export const metadata: Metadata = {
 const callingGroups = [
   { id:'incoming-calls', title:'Answer and route inbound calls', slugs:['inbound-call-handling','reception-overflow','order-confirmation-calls'] },
   { id:'meets-and-follow-ups', title:'Schedule and follow up', slugs:['outbound-lead-qualification','appointment-setting','customer-follow-up-calls','event-registration-calls','win-back-campaign-support','renewal-reminder-calls'] },
+  { id:'campaign-and-recovery', title:'Handle targeted calls and complaints', slugs:['complaint-resolution-calls','customer-payment-reminder-calls','product-launch-announcement-calls'] },
   { id:'verify-and-review', title:'Verify and review call records', slugs:['survey-calling','database-verification-calls','call-quality-review'] },
 ];
 

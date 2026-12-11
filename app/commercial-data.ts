@@ -31,6 +31,9 @@ export const commercialHeroDimensions: Record<string, { width: number; height: n
   [hero('order-confirmation-discrepancy-handoff')]: { width: 1693, height: 929 },
   [hero('database-verification-conflicting-source-review')]: { width: 1536, height: 1024 },
   [hero('call-quality-coaching-example-selection')]: { width: 1693, height: 929 },
+  '/optimization/complaint-resolution-calls.webp': { width: 1376, height: 768 },
+  '/optimization/customer-payment-reminder-calls.webp': { width: 1376, height: 768 },
+  '/optimization/product-launch-announcement-calls.webp': { width: 1376, height: 768 },
 };
 
 export const commercialServices: CallingServiceDetail[] = [
@@ -88,14 +91,26 @@ export const commercialServices: CallingServiceDetail[] = [
     audience: 'Customer operations teams with an existing relationship, a defined follow up reason, and owners for unresolved requests.',
     problem: 'Follow up becomes noise when the original commitment, preferred channel, attempt limit, and next owner are missing.',
     heroImage: hero('customer-follow-up-commitment-aging-review'), heroAlt: 'Customer follow up commitments organized by age and owner',
-    scope: ['Call from an approved commitment queue', 'Confirm the reason and current status', 'Capture a customer response or preferred next step', 'Route unresolved requests to the accountable team'],
+    scope: ["Follow up on approved chatbot handoffs and eligible add-on campaigns using separate scripts, purposes, and dispositions.", 'Call from an approved commitment queue', 'Confirm the reason and current status', 'Capture a customer response or preferred next step', 'Route unresolved requests to the accountable team'],
     inputs: ['Original commitment and source note', 'Customer contact preference and permission state', 'Approved questions and resolution options', 'Attempt cadence, close rule, and owners'],
     workflow: [{title:'Validate the commitment',body:'Check the source, age, customer preference, and whether another team has already resolved the request.'},{title:'Make the follow up',body:'State the purpose, confirm only necessary context, and record the customer answer in their words.'},{title:'Set the next action',body:'Assign an owner and due time, or close the sequence under the approved unreachable or resolved rule.'}],
     deliverables: ['Commitment follow up queue', 'Customer response notes', 'Next action and owner register', 'Unreachable and exception report'],
     boundaries: ['No new promise without authority', 'Complaints and sensitive account requests follow escalation rules', 'Opt outs and channel preferences stop incompatible outreach'],
     qualityControls: ['Commitment source check', 'Attempt cadence audit', 'Next action ownership review', 'Closed sequence sample'],
-    scenarios: [{title:'Customer confirms completion',body:'The specialist verifies the intended outcome, records the confirmation, and closes the queue item with its source.'},{title:'Original promise cannot be met',body:'The specialist acknowledges the request, avoids a replacement promise, and routes it to the owner with a response time.'}],
-    faqs: [{q:'What kinds of follow up can be supported?',a:'Defined post service, document, status, callback, and next step queues can be scoped when the caller has a clear purpose and owner.'},{q:'How many attempts should be made?',a:'Your policy should set the channel, timing, attempt limit, voicemail rule, and close state before launch.'},{q:'Can callers resolve complaints?',a:'They may complete approved routine steps. Remedies, disputes, refunds, and policy exceptions remain with authorized owners.'}],
+    scenarios: [{
+  "title": "A customer requests a human reply in chat",
+  "body": "Before dialing, check the original conversation and whether the contact requested a call. Carry forward the product question and promised callback window. When permission is unclear, route the record to the chat owner for clarification."
+}, {
+  "title": "An account is eligible for a related add-on",
+  "body": "Use the approved product language after confirming the account fits the campaign criteria. Record the customer’s use case and route interest to their account owner. Record a decline without changing the account’s current service."
+}, {title:'Customer confirms completion',body:'The specialist verifies the intended outcome, records the confirmation, and closes the queue item with its source.'},{title:'Original promise cannot be met',body:'The specialist acknowledges the request, avoids a replacement promise, and routes it to the owner with a response time.'}],
+    faqs: [{
+  "q": "What goes into a chatbot follow-up record?",
+  "a": "Include the original conversation reference, confirmed contact or permission state, unresolved question, promised response window, and the receiving owner."
+}, {
+  "q": "Can callers make an upgrade offer?",
+  "a": "Use approved offer wording only for eligible accounts. The commercial owner handles terms, negotiations, and any change to the account."
+}, {q:'What kinds of follow up can be supported?',a:'Defined post service, document, status, callback, and next step queues can be scoped when the caller has a clear purpose and owner.'},{q:'How many attempts should be made?',a:'Your policy should set the channel, timing, attempt limit, voicemail rule, and close state before launch.'},{q:'Can callers resolve complaints?',a:'They may complete approved routine steps. Remedies, disputes, refunds, and policy exceptions remain with authorized owners.'}],
     related: ['inbound-call-handling','renewal-reminder-calls','order-confirmation-calls'],
   },
   {
@@ -216,15 +231,177 @@ export const commercialServices: CallingServiceDetail[] = [
     audience: 'Calling leaders who need consistent evidence about accuracy, customer treatment, records, and escalation discipline.',
     problem: 'Quality programs become subjective when reviewers score tone alone, use different samples, or ignore the final CRM and handoff state.',
     heroImage: hero('call-quality-coaching-example-selection'), heroAlt: 'Call quality samples selected for a consistent coaching review',
-    scope: ['Select calls under an approved sampling plan', 'Score current criteria with cited evidence', 'Compare conversations with notes and outcomes', 'Route defects and coaching examples'],
+    scope: ["Reconcile approved call outcome records to subsequent funnel stages and keep unanswered, booked, held, and accepted outcomes distinct.", 'Select calls under an approved sampling plan', 'Score current criteria with cited evidence', 'Compare conversations with notes and outcomes', 'Route defects and coaching examples'],
     inputs: ['Recording and review permissions', 'Scorecard, critical rules, and examples', 'Sampling method and queue population', 'Correction owners and coaching cadence'],
     workflow: [{title:'Select the sample',body:'Use the approved population and method so completed, failed, exceptional, and transferred calls can be represented.'},{title:'Review the evidence',body:'Score the conversation, required disclosures, note, disposition, and final handoff against current criteria.'},{title:'Close the correction',body:'Calibrate disputed scores, assign corrections, and verify that repeat defects change the brief or coaching plan.'}],
     deliverables: ['Call level scorecards', 'Evidence and defect register', 'Calibration notes', 'Coaching and correction queue'],
     boundaries: ['Review access follows recording and privacy rules', 'Reviewers do not invent policy from one call', 'Managers own employment and disciplinary decisions'],
     qualityControls: ['Sample population reconciliation', 'Reviewer calibration', 'Evidence citation check', 'Correction closure review'],
-    scenarios: [{title:'Polite call with a bad record',body:'The conversation sounds helpful, but the disposition and next owner are wrong. The review scores the operational defect, not tone alone.'},{title:'Repeated unclear script step',body:'Several callers miss the same requirement. The pattern is routed for instruction design review as well as coaching.'}],
-    faqs: [{q:'How many calls should be reviewed?',a:'Choose a defensible sample based on volume, risk, queue states, new work, and known exceptions rather than one fixed number.'},{q:'Should reviewers score tone?',a:'Tone can be one criterion, but accuracy, disclosure, note quality, outcome coding, and handoff completion also need evidence.'},{q:'What is calibration?',a:'Reviewers score the same examples, compare reasoning, resolve ambiguous criteria, and record the agreed interpretation before broader scoring.'}],
+    scenarios: [{
+  "title": "A booking is counted twice in the funnel",
+  "body": "A follow-up call rebooks a meeting after the original contact cancels. Link both events to the same lead, keep the history intact, and mark only the held meeting under the agreed reporting rule."
+}, {title:'Polite call with a bad record',body:'The conversation sounds helpful, but the disposition and next owner are wrong. The review scores the operational defect, not tone alone.'},{title:'Repeated unclear script step',body:'Several callers miss the same requirement. The pattern is routed for instruction design review as well as coaching.'}],
+    faqs: [{
+  "q": "Can we use call dispositions to report the lead journey?",
+  "a": "Yes. Agree identity and stage definitions first, then link calls, handoffs, bookings, and sales acceptance by the CRM record. Report incomplete follow-through explicitly instead of inferring outcomes."
+}, {q:'How many calls should be reviewed?',a:'Choose a defensible sample based on volume, risk, queue states, new work, and known exceptions rather than one fixed number.'},{q:'Should reviewers score tone?',a:'Tone can be one criterion, but accuracy, disclosure, note quality, outcome coding, and handoff completion also need evidence.'},{q:'What is calibration?',a:'Reviewers score the same examples, compare reasoning, resolve ambiguous criteria, and record the agreed interpretation before broader scoring.'}],
     related: ['outbound-lead-qualification','inbound-call-handling','appointment-setting'],
+  },
+  {
+    slug: 'complaint-resolution-calls', title: 'Complaint Handling Calls',
+    description: 'Give customer complaints a documented first response, clear escalation owner, and a record of what the customer was told.',
+    audience: 'Customer operations teams with a defined complaint queue, a written remedy policy, and an owner for escalated cases.',
+    problem: 'A customer who has already explained the problem should not need to repeat the story to every team. Keep the original concern, the customer’s requested outcome, and the approved next step in one case record.',
+    scope: [
+      'Record the complaint as the customer describes it and tighten the timeline using approved case history.',
+      'Use the approved acknowledgment and de-escalation language. Carry out routine remedies only when the policy and role allow them.',
+      'Assign unresolved requests to the owner who can make a decision and arrange any approved callback.',
+    ],
+    inputs: [
+      'Complaint categories, urgency rules, and approved acknowledgment language',
+      'Case history and verification steps for discussing account details',
+      'Refund and remedy authority, escalation destinations, and callback expectations',
+    ],
+    workflow: [
+      {title:'Read the existing case', body:'Check open tickets, prior promises and customer contact preferences before responding.'},
+      {title:'Record the requested outcome', body:'Separate what the customer says happened, what the records show, and what they want to happen next. Escalate under the approved urgency rule.'},
+      {title:'Track the owner’s disposition', body:'Record the decision owner and promised response window. Confirm accepted ownership before closing the calling task.'},
+    ],
+    deliverables: [
+      'A case note with the complaint, timeline, prior commitments, and requested resolution',
+      'A callback or escalation record with owner and deadline',
+      'A review sample of repeated issues and unresolved cases',
+    ],
+    boundaries: [
+      'Your authorized lead approves refunds, credits, and policy exceptions.',
+      'Urgent or sensitive complaints follow your specialist route.',
+      'The call record distinguishes an acknowledgment from a resolution.',
+    ],
+    qualityControls: [
+      'Review customer language and case summaries for accuracy.',
+      'Check promised callbacks against open records.',
+      'Sample remedy wording against the policy version in use.',
+    ],
+    scenarios: [
+      {title:'A late order with a prior promise', body:'The customer says a refund was promised. The caller finds an earlier note that only promised a review, acknowledges the confusion, and sends the case to the refund owner with both records.'},
+      {title:'A second call for an unresolved problem', body:'The caller locates the open case, adds the new impact information, and checks the escalation date instead of opening a separate complaint.'},
+    ],
+    faqs: [
+      {q:'Can a caller approve a refund?', a:'Your remedy policy defines any routine steps callers may execute. Exceptions and refund decisions outside that written policy go to the authorized owner.'},
+      {q:'How is a second complaint call handled?', a:'Check for an open case before adding a new record. Capture any new evidence, retain earlier promises, and update the owner and callback instructions as needed.'},
+      {q:'What should we review after launch?', a:'Sample case summaries, escalation acceptance, and due callbacks. Compare the outcome communicated to customers with the action the case owner accepted.'},
+    ],
+    related: [
+      'inbound-call-handling',
+      'customer-follow-up-calls',
+      'call-quality-review',
+    ],
+    heroImage: '/optimization/complaint-resolution-calls.webp',
+    heroAlt: 'A customer support professional at a phone desk',
+  },
+  {
+    slug: 'customer-payment-reminder-calls', title: 'Customer Payment Reminder Calls',
+    description: 'Run approved invoice reminder calls and route payment questions, disputed balances, and account exceptions to the billing team.',
+    audience: 'Billing teams with approved business invoice reminders, a current account ledger, and a clear route for disputes.',
+    problem: 'An invoice reminder can go wrong if the balance changed overnight or someone already disputed it. Start with the current ledger status and verify who is authorized to discuss the invoice before sharing details.',
+    scope: [
+      'Call approved invoice contacts in the permitted contact window and under the latest reminder script.',
+      'Record a stated payment date, requested invoice copy, reported payment, or dispute with the appropriate disposition.',
+      'Send reports of payment or disputes to billing for verification and pause further contact under the client’s rules.',
+    ],
+    inputs: [
+      'Authorized invoice queue with statuses and permitted contacts',
+      'Approved wording, verification steps, contact cadence and stop rules',
+      'Secure payment route and dispute, payment, and escalation owners',
+    ],
+    workflow: [
+      {title:'Release the day’s invoice queue', body:'Exclude paid, disputed, or suppressed records according to the client’s instructions and check for recent payments.'},
+      {title:'Use approved reminder wording', body:'Identify the purpose after completing the verification step. Record the customer’s response as stated and provide approved billing directions.'},
+      {title:'Hand the record back to billing', body:'Document the invoice, verified contact, outcome, and next owner. Separate an expected payment date from a payment confirmed in the ledger.'},
+    ],
+    deliverables: [
+      'Attempt and outcome log with invoice references',
+      'A separate list of disputed, paid-as-reported, and unreachable records',
+      'Follow-up queue with stated dates and accountable owners',
+    ],
+    boundaries: [
+      'Billing owns settlement terms, credits, disputes and collection decisions.',
+      'Callers use approved payment routes and keep credentials out of call notes.',
+      'Authorized client owners determine the permitted audience and contact rules.',
+    ],
+    qualityControls: [
+      'Check the current balance and prior attempts before calling.',
+      'Compare the disposition with the call note and pause code.',
+      'Send conflicts between reported payment and the ledger to billing.',
+    ],
+    scenarios: [
+      {title:'A customer reports a transfer', body:'Record the reported payment date and reference, stop further reminders under the policy, and hand the item to billing to verify receipt.'},
+      {title:'A customer disputes a freight charge', body:'Capture the line in question and the customer’s explanation. Leave the amount as recorded and link the dispute to the billing owner.'},
+    ],
+    faqs: [
+      {q:'What happens when a customer disputes the balance?', a:'The caller records the affected invoice or line and uses your approved pause and routing rule. Billing reviews the evidence and decides the next action.'},
+      {q:'Can callers record a promised payment date?', a:'Yes, when the script permits it. Label it as a stated date and let billing confirm any receipt or payment plan in the system of record.'},
+      {q:'How do calls avoid duplicating an email reminder?', a:'Use a shared activity record and an agreed cadence across channels. Review the latest invoice status and previous attempts before calling.'},
+    ],
+    related: [
+      'customer-follow-up-calls',
+      'order-confirmation-calls',
+      'renewal-reminder-calls',
+    ],
+    heroImage: '/optimization/customer-payment-reminder-calls.webp',
+    heroAlt: 'Colleagues reviewing a calling worklist at a support desk',
+  },
+  {
+    slug: 'product-launch-announcement-calls', title: 'Product Launch Announcement Calls',
+    description: 'Use client-approved launch calls to explain availability, capture interest, and hand relevant follow-up to the sales or account owner.',
+    audience: 'Sales and account teams with a defined release, approved customer or prospect lists, and trained owners for questions and demos.',
+    problem: 'Launch calling works best when each audience gets the right message and the receiving team sees what the contact asked about. Timing and permissions matter when different cohorts gain access at different points.',
+    scope: [
+      'Check the released audience, contact permissions, and current launch script.',
+      'Explain the update using the approved materials and record specific questions, interest, and follow-up preferences.',
+      'Route approved demo requests and relevant objections to the correct sales or account owner.',
+    ],
+    inputs: [
+      'Audience source, eligibility criteria, and authorized call windows',
+      'Dated launch script, supported product details, and escalation map',
+      'Demo booking rules, CRM dispositions, and responsible account owners',
+    ],
+    workflow: [
+      {title:'Release the right audience', body:'Label each list by product eligibility and script version. Exclude suppressed contacts and anyone outside the approved cohort.'},
+      {title:'Confirm the reason to follow up', body:'Use the approved opening and ask which part of the release matters. Record interest, uncertainty, or a decline as separate outcomes.'},
+      {title:'Send a usable handoff', body:'Attach the topic, stated need, selected next step, and relevant eligibility information so the owner knows what was discussed.'},
+    ],
+    deliverables: [
+      'Launch outreach ledger with eligibility and current script version',
+      'Interested-contact notes with the product detail or question they raised',
+      'Demo requests and unresolved questions assigned to receiving owners',
+    ],
+    boundaries: [
+      'Product owners approve launch facts, rollout dates and claims.',
+      'Sales owns pricing, discounts, and custom terms.',
+      'Caller outreach follows the client’s approved contact and suppression rules.',
+    ],
+    qualityControls: [
+      'Review contact eligibility before dialing.',
+      'Keep interest, qualified follow-up, and accepted demos as distinct outcomes.',
+      'Sample notes after a launch-script revision to make sure the new wording was used.',
+    ],
+    scenarios: [
+      {title:'A customer asks about a feature outside their plan', body:'The caller records the feature and current plan, uses the approved availability language, and hands the question to the account owner for a qualified answer.'},
+      {title:'A prospect asks for a demonstration', body:'Capture the requested use case and intended attendees. Book only under approved rules or assign the request to the sales owner with a callback preference.'},
+    ],
+    faqs: [
+      {q:'Can callers quote launch pricing?', a:'They can repeat current, approved information when the script allows it. Custom quotes, discounts, and rollout commitments stay with the authorized team.'},
+      {q:'How do we handle different release dates by audience?', a:'Label the release cohorts and give each an effective script date. Hold contacts whose availability is uncertain and route questions to the release owner.'},
+      {q:'What evidence does sales receive?', a:'The product or use case discussed, stated interest, any unanswered question, the contact’s follow-up preference, and the agreed next step, with the CRM record linked.'},
+    ],
+    related: [
+      'outbound-lead-qualification',
+      'appointment-setting',
+      'customer-follow-up-calls',
+    ],
+    heroImage: '/optimization/product-launch-announcement-calls.webp',
+    heroAlt: 'A caller using a phone at an office workstation',
   },
 ];
 

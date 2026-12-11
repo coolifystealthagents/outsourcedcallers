@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
-import { blogPosts, researchPosts, services } from './data';
+import { commercialServices } from './commercial-data';
+import { blogPosts, researchPosts } from './data';
 
 const origin = 'https://outsourcedcallers.com';
 
@@ -17,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const blogPageCount = Math.max(1, Math.ceil(blogPosts.length / 20));
   for (let page = 2; page <= blogPageCount; page += 1) add(`/blog/page/${page}`, 'weekly', 0.5);
-  for (const service of services) add(`/services/${service.slug}`, 'monthly', 0.8);
+  for (const service of commercialServices) add(`/services/${service.slug}`, 'monthly', 0.8);
   for (const post of blogPosts) add(`/blog/${post.slug}`, 'monthly', 0.6);
   for (const post of researchPosts) add(`/research/${post.slug}`, 'monthly', 0.6);
 

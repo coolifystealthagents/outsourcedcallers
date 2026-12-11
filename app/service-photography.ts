@@ -12,4 +12,7 @@ export const servicePhotography: Record<string, { src: string; alt: string }> = 
   'database-verification-calls': { src: '/optimization/technical-help-desk-20261117.jpg', alt: 'Technical professional investigating an issue at a computer' },
   'reception-overflow': { src: '/optimization/reception-overflow.jpg', alt: 'Reception caller wearing a headset at work' },
   'call-quality-review': { src: '/optimization/call-quality-monitoring-20261117.jpg', alt: 'Colleagues discussing a quality report and next actions' },
+  'complaint-resolution-calls': { src: '/optimization/complaint-resolution-calls.webp', alt: 'A customer support professional at a phone desk' },
+  'customer-payment-reminder-calls': { src: '/optimization/customer-payment-reminder-calls.webp', alt: 'Colleagues reviewing a calling worklist at a support desk' },
+  'product-launch-announcement-calls': { src: '/optimization/product-launch-announcement-calls.webp', alt: 'A caller using a phone at an office workstation' },
 };

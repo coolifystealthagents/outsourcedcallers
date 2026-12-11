@@ -86,6 +86,9 @@ export const services = [
   { slug: "database-verification-calls", title: "Database Verification Calls", desc: "Filipino calling specialists can handle database verification calls with documented workflows, approval limits, and owner review." },
   { slug: "reception-overflow", title: "Reception Overflow", desc: "Filipino calling specialists can handle reception overflow with documented workflows, approval limits, and owner review." },
   { slug: "call-quality-review", title: "Call Quality Review", desc: "Filipino calling specialists can handle call quality review with documented workflows, approval limits, and owner review." },
+  { slug: "complaint-resolution-calls", title: "Complaint Handling Calls", desc: "Give customer complaints a documented first response, clear escalation owner, and a record of what the customer was told." },
+  { slug: "customer-payment-reminder-calls", title: "Customer Payment Reminder Calls", desc: "Run approved invoice reminder calls and route payment questions, disputed balances, and account exceptions to the billing team." },
+  { slug: "product-launch-announcement-calls", title: "Product Launch Announcement Calls", desc: "Use client-approved launch calls to explain availability, capture interest, and hand relevant follow-up to the sales or account owner." },
 ] as const;
 import { oct22BlogPosts, oct22BlogDetails } from './oct22-blog';
 import { oct22ResearchPosts } from './oct22-research';

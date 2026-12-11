@@ -25,15 +25,15 @@ function pngDimensions(path) {
 }
 
 test('commercial service slugs match the canonical service list exactly', () => {
-  assert.equal(expectedSlugs.length, 12);
+  assert.equal(expectedSlugs.length, 15);
   assert.deepEqual(actualSlugs, expectedSlugs);
-  assert.equal(new Set(actualSlugs).size, 12);
+  assert.equal(new Set(actualSlugs).size, expectedSlugs.length);
   assert.match(source, /service\.slug === slug/);
 });
 
 test('every service supplies every long form operational field', () => {
   const blocks = serviceBlocks(source);
-  assert.equal(blocks.length, 12);
+  assert.equal(blocks.length, expectedSlugs.length);
   const scalarFields = ['slug', 'title', 'description', 'audience', 'problem', 'heroImage', 'heroAlt'];
   const listFields = ['scope', 'inputs', 'workflow', 'deliverables', 'boundaries', 'qualityControls', 'scenarios', 'faqs', 'related'];
   for (const block of blocks) {
@@ -47,8 +47,14 @@ test('every service supplies every long form operational field', () => {
 
 test('every route hero exists, is unique by service topic where practical, and is high resolution', () => {
   const heroes = [...source.matchAll(/heroImage: hero\('([^']+)'\)/g)].map(match => match[1]);
-  assert.equal(heroes.length, 12);
-  assert.ok(new Set(heroes).size >= 11, 'hero selection should be route specific');
+  const photoPaths = [...source.matchAll(/heroImage: '(\/optimization\/[^']+\.webp)'/g)].map(match => match[1]);
+  assert.equal(heroes.length + photoPaths.length, expectedSlugs.length);
+  assert.ok(new Set(heroes).size >= 11, 'historical hero selection should be route specific');
+  assert.equal(new Set(photoPaths).size, photoPaths.length);
+  for (const asset of photoPaths) {
+    const file = readFileSync(join(root, 'public', asset));
+    assert.equal(file.toString('ascii', 8, 12), 'WEBP', `invalid service photo ${asset}`);
+  }
   for (const hero of heroes) {
     const path = join(root, 'public/aug21-heroes', `${hero}.png`);
     assert.ok(existsSync(path), `missing hero ${path}`);
