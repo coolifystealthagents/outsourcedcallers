@@ -1,3 +1,4 @@
+import serviceReviews from "../service-reviews.json";
 import { callHandoffs } from '../call-handoffs';
 import '../call-directory.css';
 import type { Metadata } from 'next';
@@ -29,6 +30,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const service = getServiceBySlug((await params).slug);
   if (!service) notFound();
+  const review = serviceReviews[service.slug as keyof typeof serviceReviews];
   const handoff = callHandoffs[service.slug];
   const faqs = handoff ? [...service.faqs, {q:handoff.q,a:handoff.a}] : service.faqs;
   const url = `${base}/services/${service.slug}`;
@@ -57,11 +59,13 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
 
     <section className="oc-section"><div className="oc-shell"><p className="oc-kicker">Examples</p><h2>How the operating boundary works in practice</h2><div className="oc-scenarios">{service.scenarios.map(scenario => <article key={scenario.title}><h3>{scenario.title}</h3><p>{scenario.body}</p></article>)}</div></div></section>
 
-    {handoff && <section className="oc-section oc-paper-band"><div className="oc-shell oc-example">
-      <h2>{handoff.title}</h2><p><strong>Illustrative example</strong></p><p>{handoff.scenario}</p>
-      <h3>What the receiving team gets</h3><p>{handoff.output}</p>
-    </div></section>}
-    <section className="oc-section oc-faq oc-centered-faq"><div className="oc-shell oc-narrow"><p className="oc-kicker">Frequently asked questions</p><h2>Set the rules before the first live call.</h2>{faqs.map(faq => <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}</div></section>
+    <section className="oc-section oc-paper-band"><div className="oc-shell oc-example">
+      {handoff ? <>
+              <h2>{handoff.title}</h2><p><strong>Illustrative example</strong></p><p>{handoff.scenario}</p>
+      <h3>What the receiving team gets</h3><p>{handoff.output}</p><h3 data-service-review="">{review.heading}</h3>
+            </> : <h2 data-service-review="">{review.heading}</h2>}<p>{review.example}</p>
+    </div></section>
+    <section className="oc-section oc-faq oc-centered-faq"><div className="oc-shell oc-narrow"><p className="oc-kicker">Frequently asked questions</p><h2>Set the rules before the first live call.</h2>{faqs.map(faq => <details key={faq.q}><summary>{faq.q}</summary><p>{faq.a}</p></details>)}<details data-service-review-faq=""><summary>{review.question}</summary><p>{review.answer}</p></details></div></section>
 
     <section className="oc-section oc-related"><div className="oc-shell"><p className="oc-kicker">Related services</p><h2>Compare adjacent calling lanes</h2><div className="oc-related-grid">{related.map(item => <a href={`/services/${item.slug}`} key={item.slug}><h3>{item.title}</h3><p>{item.description}</p><span>Read the service guide</span></a>)}</div></div></section>
 

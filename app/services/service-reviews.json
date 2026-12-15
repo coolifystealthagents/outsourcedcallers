@@ -1,0 +1,92 @@
+{
+  "appointment-setting": {
+    "heading": "Keep a tentative slot separate from a confirmed appointment",
+    "example": "A contact requests an appointment but needs to check with a colleague. Log the tentative time and expiry under the calendar rules, then wait for the agreed confirmation before releasing the slot to the receiving team.",
+    "question": "When does a tentative appointment count as booked?",
+    "answer": "Use the agreed booking status and confirmation requirements. Keep proposed times out of the confirmed report until the required evidence exists."
+  },
+  "call-quality-review": {
+    "heading": "Resolve conflicting ratings with the same call evidence",
+    "example": "Two reviewers score a required disclosure differently. Cite the recording timestamp and script version, group the discrepancy for calibration, and document the agreed interpretation for subsequent reviews.",
+    "question": "Who approves a scoring rule change?",
+    "answer": "The call program owner approves scorecard changes. Reviewers can bring examples and record the outcome of calibration."
+  },
+  "complaint-resolution-calls": {
+    "heading": "Retain the full timeline when a complaint is reopened",
+    "example": "A caller reports that an agreed follow-up never arrived. Capture the earlier commitment, record the new concern, and send the case to the authorized resolver with a review deadline.",
+    "question": "Can a caller offer a credit to close a complaint?",
+    "answer": "Only use explicitly approved remedies and authority limits. Route exceptions to the designated resolution owner."
+  },
+  "customer-follow-up-calls": {
+    "heading": "Close a callback loop after a channel change",
+    "example": "A customer replies by email after requesting a call. Link the response to the follow-up record, update the owner and due time, and stop repeated attempts under the approved contact rules.",
+    "question": "What should a missed callback record capture?",
+    "answer": "Use the approved disposition, time, any agreed next attempt, and the person responsible for it."
+  },
+  "customer-payment-reminder-calls": {
+    "heading": "Route a disputed balance out of the standard reminder queue",
+    "example": "A customer says a recent payment is missing from their account. Record the stated dispute using approved fields, pause routine reminders where the policy requires, and send the case to the authorized account owner.",
+    "question": "Can the caller negotiate a payment plan?",
+    "answer": "Only follow the approved script and authority. Route plan requests or disputes to the team authorized to handle them."
+  },
+  "database-verification-calls": {
+    "heading": "Keep a contact correction pending until evidence is recorded",
+    "example": "A respondent states that a listed contact left the company. Log the source, date, and approved disposition. Flag replacement details for review before a bulk record update.",
+    "question": "How are records labeled when a contact cannot be reached?",
+    "answer": "Use a separate unable-to-verify status with attempt dates. Leave confirmed corrections distinguishable from unanswered calls."
+  },
+  "event-registration-calls": {
+    "heading": "Confirm accessible arrangements through the event owner",
+    "example": "A registrant needs a detail the current event brief does not cover. Record only the approved information, refer the question to the event owner, and document who will respond and when.",
+    "question": "What is counted as a confirmed registration?",
+    "answer": "Follow the event’s confirmation rules and report pending requests separately from completed registrations."
+  },
+  "inbound-call-handling": {
+    "heading": "Preserve a handoff when the first queue is unavailable",
+    "example": "A caller reaches the correct department after its transfer window ends. Follow the approved callback path and capture the relevant reason, contact fields, and time window for the receiving owner.",
+    "question": "What happens when an inbound call falls outside the script?",
+    "answer": "Follow the program’s escalation instructions and avoid answering beyond the approved scope."
+  },
+  "order-confirmation-calls": {
+    "heading": "Hold confirmation when a customer changes a delivery detail",
+    "example": "A customer confirms the item but requests a new address. Record the requested change under the approved verification procedure and route it to the order owner before communicating completion.",
+    "question": "Can callers change an order’s destination directly?",
+    "answer": "Follow the client’s amendment and verification rules. Where approval is required, route the request and track its status."
+  },
+  "outbound-lead-qualification": {
+    "heading": "Separate an interested contact from a qualified opportunity",
+    "example": "A contact requests information but their role and need have not been confirmed. Record what they volunteered, apply the approved disposition, and give the sales owner any remaining qualification questions.",
+    "question": "Which records should proceed to follow-up?",
+    "answer": "Apply the campaign’s eligibility and contact rules, including suppression requests. Keep incomplete qualifications visible."
+  },
+  "product-launch-announcement-calls": {
+    "heading": "Escalate a product question outside the approved launch brief",
+    "example": "A prospect asks for delivery terms the launch script does not cover. Record the question, use the approved follow-up wording, and assign it to the product or sales owner who can respond.",
+    "question": "How are launch-message changes adopted?",
+    "answer": "Update the approved script version, confirm the effective time, and document which campaign records use the revised version."
+  },
+  "reception-overflow": {
+    "heading": "Keep a return message with the original transfer attempt",
+    "example": "A caller asks for a person who is unavailable while the main desk is busy. Record the attempted transfer, allowed callback details, and recipient queue so the next handler can act without asking the caller to repeat everything.",
+    "question": "What should an overflow message exclude?",
+    "answer": "Use the client’s approved fields and avoid recording sensitive information the receiving team does not need."
+  },
+  "renewal-reminder-calls": {
+    "heading": "Document when a reminder becomes a renewal question",
+    "example": "A customer asks about different terms after hearing an approved reminder. Capture their question and current decision status, then send it to the renewal owner. Leave acceptance pending until the authorized process confirms it.",
+    "question": "Can a reminder call change a contract term?",
+    "answer": "Use approved reminders only. The authorized renewal team decides and communicates changes."
+  },
+  "survey-calling": {
+    "heading": "Keep a partial interview separate from a completed response",
+    "example": "A respondent ends a survey midway. Save the approved answers and completion code, and flag whether the questionnaire allows continuation. Keep the sample report consistent about what counts as complete.",
+    "question": "Can interviewers rephrase questions?",
+    "answer": "Use the approved script and probing instructions so answers remain comparable. Flag unclear wording for the survey owner."
+  },
+  "win-back-campaign-support": {
+    "heading": "Send a returning customer’s concern to the right owner",
+    "example": "A former customer is open to a conversation but reports an unresolved issue from their last agreement. Record the concern and permission for follow-up, then route the item before using an offer beyond the allowed script.",
+    "question": "What if someone asks to stop receiving calls?",
+    "answer": "Record the approved opt-out outcome and apply the campaign’s suppression procedure before any further dialing."
+  }
+}
