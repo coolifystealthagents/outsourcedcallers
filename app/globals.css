@@ -324,3 +324,7 @@ form.card .btn, .section .btn, .service-hero .btn, .final-cta .btn { background:
   .service-module-photo{height:210px}
   .service-module>.module-arrow{justify-self:start}
 }
+
+
+/* Contrast for editorial labels, controls and section headings */
+html:root:has(link[rel="canonical"][href$="/contact-us"]) body main > section > div > p[class*="contact_kicker"]{color:#506623!important}
