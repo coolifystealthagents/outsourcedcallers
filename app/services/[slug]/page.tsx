@@ -56,7 +56,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           <h1>{service.title}</h1><p className="oc-guide-lead">{service.description}</p>
           <div className="oc-guide-actions"><a className="oc-button" href="/contact">Discuss this calling service</a><a className="oc-guide-secondary" href="#scope">Explore the scope</a></div>
         </div>
-        <figure className="oc-guide-hero-image"><Image src={servicePhotography[service.slug].src} width={2000} height={1333} alt={servicePhotography[service.slug].alt} priority sizes="(max-width: 820px) 92vw, 48vw" /></figure>
+        <figure className="oc-guide-hero-image"><Image unoptimized src={servicePhotography[service.slug].src} width={2000} height={1333} alt={servicePhotography[service.slug].alt} priority sizes="(max-width: 820px) 92vw, 48vw" /></figure>
       </div>
     </section>
 
@@ -69,7 +69,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     </div></section>
 
     <section className="oc-guide-section oc-guide-scope" id="scope"><div className="oc-shell oc-guide-feature">
-      <figure className="oc-guide-photo"><Image src={`/optimization/workflows/${service.slug}.webp`} width={1200} height={800} alt={editorial.imageAlt} sizes="(max-width: 820px) 92vw, 48vw" /><figcaption>Illustrative workplace scene</figcaption></figure>
+      <figure className="oc-guide-photo"><Image unoptimized src={`/optimization/workflows/${service.slug}.webp`} width={1200} height={800} alt={editorial.imageAlt} sizes="(max-width: 820px) 92vw, 48vw" /><figcaption>Illustrative workplace scene</figcaption></figure>
       <div><h2>What your team can delegate</h2>
         <ul className="oc-guide-responsibilities">{editorial.tasks.map(task=><li key={task.title}><CheckIcon/><div><h3>{task.title}</h3><p>{task.body}</p></div></li>)}</ul>
       </div>
