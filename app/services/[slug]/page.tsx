@@ -1,3 +1,4 @@
+import { sectionPhoto } from "../../../section-photos";
 import serviceReviews from "../service-reviews.json";
 import { callHandoffs } from '../call-handoffs';
 import { callingEditorial } from '../calling-editorial';
@@ -33,6 +34,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
 export default async function ServicePage({ params }: { params: Promise<{ slug: string }> }) {
   const service = getServiceBySlug((await params).slug);
   if (!service) notFound();
+  const bodyPhoto = sectionPhoto(service.slug, 0);
   const review = serviceReviews[service.slug as keyof typeof serviceReviews];
   const handoff = callHandoffs[service.slug];
   const editorial = callingEditorial[service.slug];
@@ -69,7 +71,7 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
     </div></section>
 
     <section className="oc-guide-section oc-guide-scope" id="scope"><div className="oc-shell oc-guide-feature">
-      <figure className="oc-guide-photo"><Image unoptimized src={`/optimization/workflows/${service.slug}.webp`} width={1200} height={800} alt={editorial.imageAlt} sizes="(max-width: 820px) 92vw, 48vw" /><figcaption>Illustrative workplace scene</figcaption></figure>
+      <figure className="oc-guide-photo"><Image src={bodyPhoto.src} alt={bodyPhoto.alt} width={2048} height={1374} unoptimized sizes="(max-width: 820px) 92vw, 48vw" /><figcaption>Illustrative workplace scene</figcaption></figure>
       <div><h2>What your team can delegate</h2>
         <ul className="oc-guide-responsibilities">{editorial.tasks.map(task=><li key={task.title}><CheckIcon/><div><h3>{task.title}</h3><p>{task.body}</p></div></li>)}</ul>
       </div>
